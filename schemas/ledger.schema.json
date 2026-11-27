@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ledger",
+  "type": "object",
+  "required": ["entries"],
+  "properties": {
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slice_id", "mode", "round", "outcome"],
+        "properties": {
+          "slice_id": {"type": "string"},
+          "mode": {"type": "string"},
+          "round": {"type": "integer"},
+          "outcome": {"type": "string"},
+          "source_hash": {"type": "string"},
+          "capped": {"type": "boolean"}
+        }
+      }
+    }
+  }
+}

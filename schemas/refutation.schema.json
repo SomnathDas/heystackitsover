@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "refutation",
+  "type": "object",
+  "required": ["hypothesis_id", "attempted", "refuted"],
+  "properties": {
+    "hypothesis_id": {"type": "string"},
+    "attempted": {"type": "boolean"},
+    "refuted": {"type": "boolean"},
+    "exceeds_persona": {"type": "boolean"},
+    "note": {"type": "string"},
+    "reasons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["file", "line", "description"],
+        "properties": {
+          "file": {"type": "string"},
+          "line": {"type": "integer"},
+          "description": {"type": "string"}
+        }
+      }
+    }
+  }
+}

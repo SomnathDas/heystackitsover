@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "target",
+  "type": "object",
+  "required": ["name", "repo", "commit", "languages"],
+  "properties": {
+    "name": {"type": "string"},
+    "repo": {"type": "string"},
+    "commit": {"type": "string"},
+    "languages": {"type": "array", "items": {"type": "string"}},
+    "readme": {"type": ["string", "null"]},
+    "security_md": {"type": ["string", "null"]},
+    "docs": {"type": "array", "items": {"type": "string"}}
+  }
+}

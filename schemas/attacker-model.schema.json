@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "attacker-model",
+  "type": "object",
+  "required": ["personas"],
+  "properties": {
+    "personas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "capabilities", "entry_points", "constraints"],
+        "properties": {
+          "id": {"type": "string"},
+          "name": {"type": "string"},
+          "capabilities": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["claim", "provenance"],
+              "properties": {
+                "claim": {"type": "string"},
+                "provenance": {"type": "string", "enum": ["documented", "CVE-evidenced", "inferred"]}
+              }
+            }
+          },
+          "entry_points": {"type": "array", "items": {"type": "string"}},
+          "constraints": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}

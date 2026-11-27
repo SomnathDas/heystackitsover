@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "threat-model",
+  "type": "object",
+  "required": ["invariants"],
+  "properties": {
+    "invariants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "bug_class", "invariant", "slot"],
+        "properties": {
+          "id": {"type": "string"},
+          "bug_class": {"type": "string"},
+          "invariant": {"type": "string"},
+          "root_cause_pattern": {"type": "string"},
+          "signature": {"type": "string"},
+          "evidence": {"type": "array", "items": {"type": "string"}},
+          "cluster_id": {"type": "string"},
+          "slot": {"type": "string", "enum": ["cve", "wildcard"]}
+        }
+      }
+    }
+  }
+}

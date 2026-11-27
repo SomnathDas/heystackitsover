@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "hypothesis",
+  "type": "object",
+  "required": ["id", "slice_id", "mode", "round"],
+  "properties": {
+    "id": {"type": "string"},
+    "slice_id": {"type": "string"},
+    "no_viable": {"type": "boolean"},
+    "tried": {"type": "array", "items": {"type": "object"}},
+    "claim": {"type": "string"},
+    "persona_id": {"type": "string"},
+    "entry_point": {"type": "string"},
+    "sink": {"type": "string"},
+    "violated_invariant": {"type": "string"},
+    "assumption_id": {"type": "string"},
+    "expected_observable": {"type": "string"},
+    "payload_sketch": {"type": "string"},
+    "mode": {"type": "string", "enum": ["variant", "invariant", "novel"]},
+    "round": {"type": "integer", "minimum": 1},
+    "framing_id": {"type": "string"},
+    "anchor_type": {"type": "string", "enum": ["real", "none", ""]},
+    "bug_class": {"type": "string"}
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "poc",
+  "type": "object",
+  "required": ["hypothesis_id", "predicted", "status"],
+  "properties": {
+    "hypothesis_id": {"type": "string"},
+    "predicted": {"type": "string"},
+    "observed": {"type": ["string", "null"]},
+    "status": {"type": "string", "enum": ["matched", "mismatch", "could_not_build"]},
+    "execution_log": {"type": "string"},
+    "note": {"type": "string"},
+    "outbound_requests": {"type": "boolean"}
+  }
+}

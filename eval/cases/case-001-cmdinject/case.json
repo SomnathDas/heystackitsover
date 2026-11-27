@@ -1,0 +1,12 @@
+{
+  "id": "case-001-cmdinject",
+  "kind": "seeded-ctf",
+  "repo": "(local synthetic; see README to build)",
+  "commit": "pre-fix",
+  "ground_truth": {
+    "files": ["src/server.py"],
+    "bug_class": "command-injection",
+    "cve": null,
+    "note": "handle_request passes attacker input to os.system without sanitization"
+  }
+}

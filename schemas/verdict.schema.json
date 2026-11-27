@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "verdict",
+  "type": "object",
+  "required": ["hypothesis_id", "verdict"],
+  "properties": {
+    "hypothesis_id": {"type": "string"},
+    "verdict": {"type": "string", "enum": ["confirmed", "needs_validation", "rejected"]},
+    "severity": {"type": ["string", "null"]},
+    "rationale": {"type": "string"},
+    "unresolved_fact": {"type": ["string", "null"]},
+    "evidence": {"type": "object"},
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "skill_hash": {"type": "string"},
+        "agent_hashes": {"type": "object"},
+        "opencode_version": {"type": "string"},
+        "model": {"type": "string"}
+      }
+    }
+  }
+}

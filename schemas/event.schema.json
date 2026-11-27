@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "event",
+  "type": "object",
+  "required": ["ts", "action"],
+  "properties": {
+    "ts": {"type": "string"},
+    "action": {"type": "string"},
+    "stage": {"type": "string"},
+    "agent": {"type": "string"},
+    "hypothesis": {"type": "string"},
+    "detail": {"type": "string"}
+  }
+}

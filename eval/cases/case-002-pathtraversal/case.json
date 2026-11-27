@@ -1,0 +1,12 @@
+{
+  "id": "case-002-pathtraversal",
+  "kind": "seeded-ctf",
+  "repo": "(local synthetic; see README to build)",
+  "commit": "pre-fix",
+  "ground_truth": {
+    "files": ["src/files.py"],
+    "bug_class": "path-traversal",
+    "cve": null,
+    "note": "read_file joins user path onto a base dir without normalizing ../"
+  }
+}

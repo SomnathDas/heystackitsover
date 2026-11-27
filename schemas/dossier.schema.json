@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "dossier",
+  "type": "object",
+  "required": ["slice_id", "persona_id", "assumptions"],
+  "properties": {
+    "slice_id": {"type": "string"},
+    "persona_id": {"type": "string"},
+    "mode": {"type": "string", "enum": ["variant", "invariant", "novel", ""]},
+    "entry_points": {"type": "array", "items": {"type": "string"}},
+    "call_chain": {"type": "array", "items": {"type": "string"}},
+    "guards": {"type": "array", "items": {"type": "string"}},
+    "trust_boundaries": {"type": "array", "items": {"type": "string"}},
+    "promises": {"type": "array", "items": {"type": "string"}},
+    "sinks": {"type": "array", "items": {"type": "string"}},
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "text"],
+        "properties": {
+          "id": {"type": "string"},
+          "text": {"type": "string"},
+          "status": {"type": "string", "enum": ["proposed", "approved", "struck"]}
+        }
+      }
+    },
+    "approved": {"type": "boolean"}
+  }
+}

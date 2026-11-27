@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "slice-proposals",
+  "type": "object",
+  "required": ["proposals"],
+  "properties": {
+    "proposals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "persona_id", "rationale", "score"],
+        "properties": {
+          "id": {"type": "string"},
+          "persona_id": {"type": "string"},
+          "rationale": {"type": "string"},
+          "score": {"type": "number"},
+          "signals": {"type": "object"},
+          "entry_points": {"type": "array", "items": {"type": "string"}},
+          "files": {"type": "array", "items": {"type": "string"}},
+          "picked": {"type": "boolean"}
+        }
+      }
+    }
+  }
+}
